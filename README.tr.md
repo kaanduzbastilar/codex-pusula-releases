@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 için Codex Pusula 0.2.3’ü indir (ZIP)](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/Codex-Pusula-0.2.3-Windows-x64.zip)** · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.2.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.3.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -12,9 +12,11 @@ Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak
 
 ## Windows x64 kurulumu
 
-1. Sürümler sayfasından `Windows-x64.zip` ile biten paketi indir. Önceki sürüm açıksa **Çıkış** düğmesini kullan.
-2. ZIP’i bir klasöre çıkar ve `Codex-Pusula.exe` dosyasını çalıştır. Microsoft Edge WebView2 Runtime gerekir. Dil seçimi sağ üsttedir.
+1. Eski Pusula açıksa **Çıkış**’a bas. Başlat menüsü, masaüstü kısayolu ve güncellemeler için kurucuyu çalıştır. Taşınabilir sürüm için ZIP’i çıkarıp `Codex-Pusula.exe` dosyasını aç.
+2. Microsoft Edge WebView2 Runtime gerekir. Dil seçimi sağ üsttedir. Windows ile tepside başlatmayı **Ayarlar** bölümünden açabilirsin.
 3. Kullanım bilgileri için Codex’te oturum aç. Pusula, Codex ile gelen CLI’ı veya PATH üzerindeki `codex.exe` dosyasını kullanır.
+
+**Ayarlar → Güncellemeleri denetle** ile yeni sürümü kontrol et. Otomatik denetim açıkken Pusula açılışta ve altı saatte bir GitHub'a bağlanır. Kurulu kopya yeni kurucuyu indirip SHA-256 değerini doğrular ve çıkışta yükler. Taşınabilir kopya indirme bağlantısı gösterir. GitHub’a sohbet veya hesap bilgisi gönderilmez.
 
 ## Günlük kullanım
 

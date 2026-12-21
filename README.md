@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Download Codex Pusula 0.2.3 for Windows x64 (ZIP)](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/Codex-Pusula-0.2.3-Windows-x64.zip)** · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.2.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/SHA256SUMS.txt)
+**[Windows x64 installer · 0.3.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -12,9 +12,11 @@ The Windows app is unsigned. To receive release notifications on GitHub, select 
 
 ## Install on Windows x64
 
-1. Under Releases, choose the file ending in `Windows-x64.zip`. Exit any running copy before updating.
-2. Extract the archive and run `Codex-Pusula.exe`. Microsoft Edge WebView2 Runtime is required. Select **English** in the top-right menu.
+1. Exit any older copy. Use Setup for Start menu and desktop shortcuts and automatic updates. For portable use, extract the ZIP and open `Codex-Pusula.exe`.
+2. Requires Microsoft Edge WebView2 Runtime. Choose English or Turkish in the top-right menu. Open **Settings** to start in the tray with Windows.
 3. Sign in to Codex for live readings. Pusula uses the bundled Codex CLI or `codex.exe` on your PATH.
+
+**Settings → Check for updates** checks GitHub now. Automatic checks run at launch and every six hours. Installed copies verify the download against the GitHub SHA-256 digest and apply the update on exit. Portable copies show the download link. No chats or account details are sent to GitHub.
 
 ## Using Pusula
 
