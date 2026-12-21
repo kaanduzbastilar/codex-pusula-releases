@@ -4,7 +4,9 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**Dağıtım** · İlk genel sürüm hazırlık aşamasında. İndirmeler açıldığında bildirim almak için **Watch → Custom → Releases** seçeneğini işaretle.
+**[Windows x64 için Codex Pusula 0.2.3’ü indir (ZIP)](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/Codex-Pusula-0.2.3-Windows-x64.zip)** · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.2.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/SHA256SUMS.txt)
+
+Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
 <img src="assets/limits.png" width="780" alt="Örnek hesaplarla uygulama ekranı" />
 

@@ -4,7 +4,9 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**Availability** · The first public build is in preparation. To get notified, select **Watch → Custom → Releases** on GitHub.
+**[Download Codex Pusula 0.2.3 for Windows x64 (ZIP)](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/Codex-Pusula-0.2.3-Windows-x64.zip)** · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.2.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.2.3/SHA256SUMS.txt)
+
+The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
 <img src="assets/limits.png" width="780" alt="App preview using sample accounts" />
 
