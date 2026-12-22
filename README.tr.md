@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.3.1](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.1) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.3.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -25,6 +25,8 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 İnternet bağlantısı olmayan bir PC için [Microsoft’un tam x64 kurucusunu](https://go.microsoft.com/fwlink/?linkid=2124701) başka bir bilgisayarda indir, taşı ve çalıştır. Sonra uygulamayı yeniden aç.
 
 ## Günlük kullanım
+
+Pencere 90 saniye boyunca gizli veya simge durumunda kalırsa Pusula, WebView2’den bellek kullanımını azaltmasını ister. Yeniden açtığında aynı pencere normal moda döner. Bellek tasarrufu sisteme göre değişir.
 
 - **Genel bakış** ekranı yenilenme saatlerini yerel saate göre gösterir. **Önceki ölçüm** son başarılı kontrolün değeridir. X ile uygulama sistem tepsisine gizlenir.
 - **Hesap ekle** ile ikinci kişisel hesaba tarayıcıdan giriş yap. Yerel geçiş için önce Codex ve CLI oturumlarını tamamen kapat. **Geç** düğmesine basıp onayı bekle, sonra Codex’i aç. Yerel mod tek çalışma alanlı, dosya tabanlı kişisel hesapları destekler.
