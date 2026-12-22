@@ -4,11 +4,11 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.3.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.4.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/Codex-Pusula-0.4.0-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/Codex-Pusula-0.4.0-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.4.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
-<img src="assets/limits.png" width="780" alt="Örnek hesaplarla uygulama ekranı" />
+<img src="assets/limits-tr.png" width="780" alt="Örnek hesaplarla uygulama ekranı" />
 
 ## Windows x64 kurulumu
 
@@ -16,7 +16,7 @@ Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak
 2. Microsoft Edge WebView2 Runtime gerekir. Dil seçimi sağ üsttedir. Windows ile tepside başlatmayı **Ayarlar** bölümünden açabilirsin.
 3. Kullanım bilgileri için Codex’te oturum aç. Pusula, Codex ile gelen CLI’ı veya PATH üzerindeki `codex.exe` dosyasını kullanır.
 
-**Ayarlar → Güncellemeleri denetle** ile yeni sürümü kontrol et. Otomatik denetim açıkken Pusula açılışta ve altı saatte bir GitHub'a bağlanır. Kurulu kopya yeni kurucuyu indirip SHA-256 değerini doğrular ve çıkışta yükler. Taşınabilir kopya indirme bağlantısı gösterir. GitHub’a sohbet veya hesap bilgisi gönderilmez.
+**Ayarlar → Güncellemeleri otomatik denetle** varsayılan olarak açıktır. Pusula açılıştan 15 saniye sonra ve altı saatte bir GitHub’ı kontrol eder. Bir hata olursa önce 5, ardından 30 dakika sonra tekrar dener. Kurulu kopya doğrulanan paketi **Çıkış** sırasında veya **Şimdi güncelle** ile kurar. X yalnızca pencereyi gizler. Taşınabilir ZIP sürümü bildirim gösterir. Kurucu, GitHub’daki SHA-256 değeriyle doğrulanır. GitHub’a sohbet veya hesap bilgisi gönderilmez.
 
 ### Windows’ta WebView2
 
@@ -24,12 +24,19 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 
 İnternet bağlantısı olmayan bir PC için [Microsoft’un tam x64 kurucusunu](https://go.microsoft.com/fwlink/?linkid=2124701) başka bir bilgisayarda indir, taşı ve çalıştır. Sonra uygulamayı yeniden aç.
 
+## Hesap havuzu
+
+**Genel bakış → Hesap havuzu** bölümünde aktif oturum üstte kalır. Diğer hesapların son bilinen limitleri, varsa ölçüm saatiyle gösterilir. Pusula kapandığında bu ölçümler silinir. Üç veya daha fazla alternatif hesap listelendiğinde arama alanı açılır.
+
+**Hesap ekle** ile her kişisel hesaba bir defa tarayıcıdan giriş yap. Yerel modda ekleme aktif hesabı değiştirmez. Geçiş yapmak için Codex masaüstü ve CLI oturumlarını kapat, **Geç** düğmesi etkinleşince tıkla ve doğrulamanın ardından Codex’i aç. Oturum süresi dolarsa tekrar giriş gerekebilir. Pusula kota dolduğunda kendi başına hesap değiştirmez.
+
+Yerel geçiş, tek çalışma alanlı ve dosya tabanlı kişisel hesaplarla çalışır.
+
 ## Günlük kullanım
 
 Pencere 90 saniye boyunca gizli veya simge durumunda kalırsa Pusula, WebView2’den bellek kullanımını azaltmasını ister. Yeniden açtığında aynı pencere normal moda döner. Bellek tasarrufu sisteme göre değişir.
 
 - **Genel bakış** ekranı yenilenme saatlerini yerel saate göre gösterir. **Önceki ölçüm** son başarılı kontrolün değeridir. X ile uygulama sistem tepsisine gizlenir.
-- **Hesap ekle** ile ikinci kişisel hesaba tarayıcıdan giriş yap. Yerel geçiş için önce Codex ve CLI oturumlarını tamamen kapat. **Geç** düğmesine basıp onayı bekle, sonra Codex’i aç. Yerel mod tek çalışma alanlı, dosya tabanlı kişisel hesapları destekler.
 - **Sohbet yedeği** ile 100 sohbete ve 96 MiB metne kadar seç. En az 12 karakterli benzersiz bir parola kullan. Yedek açılırken şifresiz bir metin dosyası oluşturulur. Geçmiş Codex’e geri yüklenmez. Kayıp parola kurtarılamaz.
 
 ## Gizlilik

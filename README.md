@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Windows x64 installer · 0.3.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/Codex-Pusula-0.3.2-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.2/SHA256SUMS.txt)
+**[Windows x64 installer · 0.4.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/Codex-Pusula-0.4.0-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/Codex-Pusula-0.4.0-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.4.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.4.0/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -16,7 +16,7 @@ The Windows app is unsigned. To receive release notifications on GitHub, select 
 2. Requires Microsoft Edge WebView2 Runtime. Choose English or Turkish in the top-right menu. Open **Settings** to start in the tray with Windows.
 3. Sign in to Codex for live readings. Pusula uses the bundled Codex CLI or `codex.exe` on your PATH.
 
-**Settings → Check for updates** checks GitHub now. Automatic checks run at launch and every six hours. Installed copies verify the download against the GitHub SHA-256 digest and apply the update on exit. Portable copies show the download link. No chats or account details are sent to GitHub.
+**Settings → Check automatically for updates** is on by default. Pusula checks GitHub 15 seconds after launch and every six hours. Failed checks are retried after 5 minutes, then 30 minutes. Installed copies apply verified updates when you **Quit** or click **Update now**. X only hides the window. Portable ZIP copies show a notification. The installer is verified against the GitHub SHA-256 digest. No chats or account details are sent to GitHub.
 
 ### WebView2 on Windows
 
@@ -24,12 +24,19 @@ At launch the app skips setup if Microsoft Edge WebView2 Runtime is available. I
 
 For an offline PC, get the [Microsoft x64 standalone installer](https://go.microsoft.com/fwlink/?linkid=2124701) on another computer, transfer and run it, then reopen the app.
 
+## Account pool
+
+In **Overview → Account pool**, your active sign-in stays at the top. Other accounts show their last known limits with the time they were checked, if available. These readings are cleared when you quit Pusula. Search appears when at least three other entries are listed.
+
+Use **Add account** to sign in to each personal account once in the browser. In local mode, adding an account leaves your current sign-in active. Quit Codex Desktop and its CLI, click **Switch** when enabled, wait for verification, then reopen Codex. Expired sessions may need a new sign-in. Pusula does not switch accounts automatically when a limit is reached.
+
+Local switching supports personal accounts with one workspace and file-based sign-in.
+
 ## Using Pusula
 
 After 90 seconds hidden or minimized, Pusula asks WebView2 to use less memory. Restoring the window returns the same view to normal mode. Savings vary by system.
 
 - **Overview** shows remaining usage and local reset times. **Previous reading** marks the last successful check. Closing the window keeps the app in the system tray.
-- **Add account** opens the browser for your second personal account. For local switching, quit Codex and its CLI, click **Switch**, wait for confirmation and reopen Codex. Local profiles support file-based sign-in with one personal workspace.
 - **Chat backup** supports up to 100 chats and 96 MiB of text. Use a unique passphrase of at least 12 characters. Opening a backup writes an unencrypted text file and leaves Codex history unchanged. Lost passphrases cannot be recovered.
 
 ## Privacy
