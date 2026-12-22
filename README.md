@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Windows x64 installer · 0.5.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/SHA256SUMS.txt)
+**[Windows x64 installer · 0.5.3](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -36,13 +36,17 @@ Use **Add account** to sign in to each personal account once in the browser. In 
 
 Keep Pusula running and Codex Desktop and other CLI sessions closed. Once Pusula verifies the new account’s usage allowance, project, latest turn and queue order, Codex processes its native queue. The account pool shows progress. If enabled, desktop restart happens after processing. Using the history and messages with the new account may consume quota and change project files. Drafts are excluded.
 
-This requires experimental Codex queue support. Pusula checks up to 100 queued messages. Ambiguous chats, a changed queue or missing data prevent sending. Codex can advance to the next message after an error. Pusula reports the batch as incomplete in that case. Pusula never grants approvals or automatically retries an uncertain submission. After an error or disconnect, review the last reply and remaining queue in Codex before resending.
+**Account pool → Last switch** shows a separate status for the interrupted task and each message. Pusula checks the completed turns and their message IDs in order. Continuation also works outside Git repositories under the existing Codex permissions.
 
-In **Auto switch → Resume after switching**, save **Detect the chat stopped by the limit** once. Leave Pusula running so it can observe the same account go from available usage to an exhausted quota. If exactly one current Codex Desktop chat stopped at the usage limit within the last hour, Pusula attempts to resume it once with Codex CLI in the same project after switching. The setting stays on for future switches.
+When both automatic resume and queue delivery are enabled under **Auto switch**, Pusula also checks for consecutive text submissions rejected at the usage limit in the same chat. The interrupted task comes first, followed by verified rejected messages and the remaining native queue. This can use the new account’s quota and chat history and modify project files. Pusula keeps short fingerprints in memory. Messages remain in Codex’s own local storage.
+
+Experimental Codex queue support is required. Pusula checks up to 100 pending messages. Recovery from history is limited to identified text submissions without tool activity or a response. Pusula never grants approvals or automatically retries uncertain deliveries. Codex may advance its own queue after a failure. Review the chat before resending.
+
+In **Auto switch → Resume after switching**, save **Detect the chat stopped by the limit** once. Leave Pusula running so it can observe the same account go from available usage to an exhausted quota. If exactly one current Codex Desktop chat stopped at the usage limit within the last hour, Pusula attempts to resume it once with the Codex app server in the same project after switching. The setting stays on for future switches.
 
 Another running job, a newer turn or an ambiguous match prevents automatic continuation. Old failures from before Pusula started are skipped. Detection defaults to off. Resuming uses the chat history with the new account, can consume quota and may change project files.
 
-To **Resume the selected chat once**, choose a local chat and save. At the next automatic switch, Pusula starts Codex CLI in the same project only if the latest turn stopped at the usage limit after selection and within the last hour. The new account uses the chat history and may spend quota and modify files. Check the result in your chat. Encrypted backups can travel between computers and open as text. They do not create live Codex chats.
+To **Resume the selected chat once**, choose a local chat and save. At the next automatic switch, Pusula uses the Codex app server in the same project only if the latest turn stopped at the usage limit after selection and within the last hour. The new account uses the chat history and may spend quota and modify files. Check the result in your chat. Encrypted backups can travel between computers and open as text. They do not create live Codex chats.
 
 Local switching supports personal accounts with one workspace and file-based sign-in.
 

@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.5.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.5.3](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -36,13 +36,17 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 
 Pusula açık, Codex masaüstü ve diğer CLI oturumları kapalı kalsın. Yeni hesabın kullanım hakkı, proje, son işlem ve kuyruk sırası doğrulandıktan sonra Codex kendi kuyruğunu işler. İlerleme hesap havuzunda görünür. Yeniden açma etkinse Codex kuyruk işlemi bitince açılır. Yeni hesap geçmişi ve mesajları kullanır, kota harcayabilir ve proje dosyalarını değiştirebilir. Taslaklar gönderilmez.
 
-Codex’in deneysel kuyruk desteği gerekir. Pusula en fazla 100 bekleyen mesajı doğrular. Birden fazla olası sohbet, değişmiş kuyruk veya eksik veri varsa gönderimi atlar. Codex bir mesaj hata verse bile sıradaki mesaja geçebilir. Pusula bu durumda başarı bildirmez. İzin isteği, hata veya bağlantı kesintisinde Pusula onay vermez ve otomatik tekrar denemez. Tekrar göndermeden önce Codex’te son yanıtı ve kalan kuyruğu kontrol et.
+**Hesap havuzu → Son geçiş** bölümünde devam isteğinin ve her mesajın durumunu ayrı ayrı görebilirsin. Pusula, işlenen mesajların kimliklerini ve tamamlanma sırasını Codex kayıtlarından doğrular. Sohbet Git deposu dışında da sürdürülebilir. Codex’in mevcut izin kuralları geçerlidir.
 
-**Oto geçiş → Geçişten sonra sohbete devam et → Kota nedeniyle duran sohbeti algıla** seçeneğini bir kez kaydet. Pusula açıkken aynı hesabın önce kullanılabilir olduğunu, ardından kotasının dolduğunu doğrular. Son bir saat içinde kota hatasıyla durmuş tek bir güncel Codex Desktop sohbetini bulursa geçişten sonra aynı projede Codex CLI ile bir kez devam etmeyi dener. Sohbeti her seferinde seçmen gerekmez.
+**Oto geçiş** altında otomatik devam ve kuyruk gönderimi birlikte açıksa, Pusula aynı sohbette peş peşe kota hatası almış metin mesajlarını da kurtarmayı dener. Önce yarım kalan iş sürer, ardından doğrulanan metinler ve hâlâ bekleyen mesajlar sırayla işlenir. Bu işlem yeni hesabın kotasını ve sohbet geçmişini kullanabilir, proje dosyalarını değiştirebilir. Kuyruk kontrolü için Pusula bellekte kısa özet değerleri tutar. Mesajlar Codex’in kendi yerel kayıtlarında kalır.
+
+Deneysel Codex kuyruk desteği gerekir. En fazla 100 bekleyen mesaj kontrol edilir. Geçmişten kurtarma yalnızca kimliği doğrulanmış, araç çalıştırmamış ve yanıt üretmemiş metinlerle sınırlıdır. Belirsiz sonuçlarda Pusula otomatik tekrar denemez veya izin vermez. Codex kendi kuyruğunda bir hata sonrasında ilerleyebilir. Yeniden göndermeden önce sohbeti kontrol et.
+
+**Oto geçiş → Geçişten sonra sohbete devam et → Kota nedeniyle duran sohbeti algıla** seçeneğini bir kez kaydet. Pusula açıkken aynı hesabın önce kullanılabilir olduğunu, ardından kotasının dolduğunu doğrular. Son bir saat içinde kota hatasıyla durmuş tek bir güncel Codex Desktop sohbetini bulursa geçişten sonra aynı projede Codex uygulama sunucusuyla bir kez devam etmeyi dener. Sohbeti her seferinde seçmen gerekmez.
 
 Başka bir iş sürüyorsa, daha yeni bir işlem varsa veya hangi sohbetin durduğu belirsizse otomatik devam atlanır. Pusula kapalıyken yaşanan eski hatalar yeniden çalıştırılmaz. Otomatik algılama varsayılan olarak kapalıdır. Yeni hesap sohbet geçmişini kullanır, kota harcayabilir ve proje dosyalarını değiştirebilir.
 
-**Seçili sohbeti bir kez sürdür** ile yerel bir sohbet seç ve kaydet. İlk otomatik geçişte yalnızca seçimden sonra kota nedeniyle duran, bir saatten yeni son işlem için aynı projede Codex CLI çağrılır. Yeni hesap sohbet geçmişini kullanır, kotası harcanabilir ve proje dosyaları değişebilir. CLI kapandığında sonucu sohbette kontrol et. Başka bilgisayara şifreli yedeği taşıyabilirsin. Açılan metin dosyası Codex’e canlı sohbet olarak eklenmez.
+**Seçili sohbeti bir kez sürdür** ile yerel bir sohbet seç ve kaydet. İlk otomatik geçişte yalnızca seçimden sonra kota nedeniyle duran, bir saatten yeni son işlem için aynı projede Codex uygulama sunucusu kullanılır. Yeni hesap sohbet geçmişini kullanır, kotası harcanabilir ve proje dosyaları değişebilir. İşlem tamamlandığında sonucu sohbette kontrol et. Başka bilgisayara şifreli yedeği taşıyabilirsin. Açılan metin dosyası Codex’e canlı sohbet olarak eklenmez.
 
 Yerel geçiş, tek çalışma alanlı ve dosya tabanlı kişisel hesaplarla çalışır.
 
