@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.5.1](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.1/Codex-Pusula-0.5.1-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.1/Codex-Pusula-0.5.1-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.1) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.1/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.5.2](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/Codex-Pusula-0.5.2-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.2) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.2/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -26,17 +26,23 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 
 ## Hesap havuzu
 
-**Genel bakış → Hesap havuzu** bölümünde aktif oturum üstte kalır. Diğer hesapların son bilinen limitleri, varsa ölçüm saatiyle gösterilir. Pusula kapandığında bu ölçümler silinir. Üç veya daha fazla alternatif hesap listelendiğinde arama alanı açılır.
+**Genel bakış → Hesap havuzu** bölümünde aktif oturum üstte kalır. Kayıtlı kişisel hesapların limitlerini geçiş yapmadan karşılaştırabilirsin. **Yenile** her hesabı ayrı Codex profilinde kontrol eder. Havuzda kalan yüzdeler, yerel yenilenme saatleri ve son ölçüm görünür. Kontrol başarısız olursa **Önceki ölçüm** etiketi eski veriyi belirtir. **Kapat ve geç** sonrasında Codex tepside kalırsa 60 saniye içinde tepsiden çıkış yap ve ayrı CLI oturumlarını kapat. Beklerken geçişi iptal edebilirsin. Pusula kapandığında bu ölçümler silinir. Üç veya daha fazla alternatif hesap listelendiğinde arama alanı açılır.
 
 **Hesap ekle** ile her kişisel hesaba bir defa tarayıcıdan giriş yap. Yerel modda ekleme aktif hesabı değiştirmez. Geçiş yapmak için Codex masaüstü ve CLI oturumlarını kapat, **Geç** düğmesi etkinleşince tıkla ve doğrulamanın ardından Codex’i aç. Oturum süresi dolarsa tekrar giriş gerekebilir.
 
 **Oto geçiş** varsayılan olarak kapalıdır. İki veya daha fazla yerel kişisel hesapla açtığında Pusula, yaklaşık 90 saniyede bir etkin hesabı kontrol eder. Kota gerçekten tükendiyse yeni ölçümle kullanım hakkı doğrulanan ilk kayıtlı hesabı seçer. Pusula açık kalmalı. **Geçişte Codex’i kapatıp aç** seçeneği tek bir Codex masaüstü penceresine normal kapatma isteği gönderir. Otomatik kapatma için yakın zamanda kota nedeniyle duran bir işlem gerekir. Kapanmayan pencere, başka CLI oturumları veya belirsiz durumlar geçişi bekletebilir. Uygulama zorla kapatılmaz. Geçişten sonra Windows’tan Codex’i açması istenir.
 
+**Oto geçiş → Bekleyen mesajları sırayla gönder** seçeneği varsayılan olarak kapalıdır. Açarsan Pusula, elle veya otomatik yerel hesap geçişinden önce Codex Desktop kuyruğunu kontrol eder. Otomatik devam için doğrulanan bir sohbet varsa yalnızca o sohbete bakar ve önce yarım kalan işi sürdürür. Elle geçişte tek bir sohbetin kuyruğu varsa göndermeye başlar. Hesap eklemek gönderim başlatmaz.
+
+Pusula açık, Codex masaüstü ve diğer CLI oturumları kapalı kalsın. Yeni hesabın kullanım hakkı, proje, son işlem ve kuyruk sırası doğrulandıktan sonra Codex kendi kuyruğunu işler. İlerleme hesap havuzunda görünür. Yeniden açma etkinse Codex kuyruk işlemi bitince açılır. Yeni hesap geçmişi ve mesajları kullanır, kota harcayabilir ve proje dosyalarını değiştirebilir. Taslaklar gönderilmez.
+
+Codex’in deneysel kuyruk desteği gerekir. Pusula en fazla 100 bekleyen mesajı doğrular. Birden fazla olası sohbet, değişmiş kuyruk veya eksik veri varsa gönderimi atlar. Codex bir mesaj hata verse bile sıradaki mesaja geçebilir. Pusula bu durumda başarı bildirmez. İzin isteği, hata veya bağlantı kesintisinde Pusula onay vermez ve otomatik tekrar denemez. Tekrar göndermeden önce Codex’te son yanıtı ve kalan kuyruğu kontrol et.
+
 **Oto geçiş → Geçişten sonra sohbete devam et → Kota nedeniyle duran sohbeti algıla** seçeneğini bir kez kaydet. Pusula açıkken aynı hesabın önce kullanılabilir olduğunu, ardından kotasının dolduğunu doğrular. Son bir saat içinde kota hatasıyla durmuş tek bir güncel Codex Desktop sohbetini bulursa geçişten sonra aynı projede Codex CLI ile bir kez devam etmeyi dener. Sohbeti her seferinde seçmen gerekmez.
 
-Başka bir iş sürüyorsa, daha yeni bir işlem varsa veya hangi sohbetin durduğu belirsizse otomatik devam atlanır. Pusula kapalıyken yaşanan eski hatalar yeniden çalıştırılmaz. Otomatik algılama varsayılan olarak kapalıdır. Yeni hesap sohbet geçmişini kullanır, kota harcayabilir ve proje dosyalarını değiştirebilir. Bekleyen mesajlar gönderilmez.
+Başka bir iş sürüyorsa, daha yeni bir işlem varsa veya hangi sohbetin durduğu belirsizse otomatik devam atlanır. Pusula kapalıyken yaşanan eski hatalar yeniden çalıştırılmaz. Otomatik algılama varsayılan olarak kapalıdır. Yeni hesap sohbet geçmişini kullanır, kota harcayabilir ve proje dosyalarını değiştirebilir.
 
-**Seçili sohbeti bir kez sürdür** ile yerel bir sohbet seç ve kaydet. İlk otomatik geçişte yalnızca seçimden sonra kota nedeniyle duran, bir saatten yeni son işlem için aynı projede Codex CLI çağrılır. Yeni hesap sohbet geçmişini kullanır, kotası harcanabilir ve proje dosyaları değişebilir. Kuyruktaki mesajlar gönderilmez. CLI kapandığında sonucu sohbette kontrol et. Başka bilgisayara şifreli yedeği taşıyabilirsin. Açılan metin dosyası Codex’e canlı sohbet olarak eklenmez.
+**Seçili sohbeti bir kez sürdür** ile yerel bir sohbet seç ve kaydet. İlk otomatik geçişte yalnızca seçimden sonra kota nedeniyle duran, bir saatten yeni son işlem için aynı projede Codex CLI çağrılır. Yeni hesap sohbet geçmişini kullanır, kotası harcanabilir ve proje dosyaları değişebilir. CLI kapandığında sonucu sohbette kontrol et. Başka bilgisayara şifreli yedeği taşıyabilirsin. Açılan metin dosyası Codex’e canlı sohbet olarak eklenmez.
 
 Yerel geçiş, tek çalışma alanlı ve dosya tabanlı kişisel hesaplarla çalışır.
 
