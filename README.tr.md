@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.3.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.3.1](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.1) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -17,6 +17,12 @@ Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak
 3. Kullanım bilgileri için Codex’te oturum aç. Pusula, Codex ile gelen CLI’ı veya PATH üzerindeki `codex.exe` dosyasını kullanır.
 
 **Ayarlar → Güncellemeleri denetle** ile yeni sürümü kontrol et. Otomatik denetim açıkken Pusula açılışta ve altı saatte bir GitHub'a bağlanır. Kurulu kopya yeni kurucuyu indirip SHA-256 değerini doğrular ve çıkışta yükler. Taşınabilir kopya indirme bağlantısı gösterir. GitHub’a sohbet veya hesap bilgisi gönderilmez.
+
+### Windows’ta WebView2
+
+Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullanılabilir bir sürüm varsa kurulum ve indirme adımlarını atlar. Eksikse onayını ister, Microsoft’un küçük kurucusunu indirip dijital imzasını doğrular. Kurulum bitince kendiliğinden açılır. WebView2 için WinGet gerekmez.
+
+İnternet bağlantısı olmayan bir PC için [Microsoft’un tam x64 kurucusunu](https://go.microsoft.com/fwlink/?linkid=2124701) başka bir bilgisayarda indir, taşı ve çalıştır. Sonra uygulamayı yeniden aç.
 
 ## Günlük kullanım
 

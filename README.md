@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Windows x64 installer · 0.3.0](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/Codex-Pusula-0.3.0-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.0) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.0/SHA256SUMS.txt)
+**[Windows x64 installer · 0.3.1](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/Codex-Pusula-0.3.1-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.3.1) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.3.1/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -17,6 +17,12 @@ The Windows app is unsigned. To receive release notifications on GitHub, select 
 3. Sign in to Codex for live readings. Pusula uses the bundled Codex CLI or `codex.exe` on your PATH.
 
 **Settings → Check for updates** checks GitHub now. Automatic checks run at launch and every six hours. Installed copies verify the download against the GitHub SHA-256 digest and apply the update on exit. Portable copies show the download link. No chats or account details are sent to GitHub.
+
+### WebView2 on Windows
+
+At launch the app skips setup if Microsoft Edge WebView2 Runtime is available. If missing, it asks for permission, downloads Microsoft’s small bootstrapper, verifies the digital signature and runs it silently. Startup continues after the runtime is detected. No WinGet dependency for WebView2.
+
+For an offline PC, get the [Microsoft x64 standalone installer](https://go.microsoft.com/fwlink/?linkid=2124701) on another computer, transfer and run it, then reopen the app.
 
 ## Using Pusula
 
