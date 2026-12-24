@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.5.3](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.5.4](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.4) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -30,7 +30,9 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 
 **Hesap ekle** ile her kişisel hesaba bir defa tarayıcıdan giriş yap. Yerel modda ekleme aktif hesabı değiştirmez. Geçiş yapmak için Codex masaüstü ve CLI oturumlarını kapat, **Geç** düğmesi etkinleşince tıkla ve doğrulamanın ardından Codex’i aç. Oturum süresi dolarsa tekrar giriş gerekebilir.
 
-**Oto geçiş** varsayılan olarak kapalıdır. İki veya daha fazla yerel kişisel hesapla açtığında Pusula, yaklaşık 90 saniyede bir etkin hesabı kontrol eder. Kota gerçekten tükendiyse yeni ölçümle kullanım hakkı doğrulanan ilk kayıtlı hesabı seçer. Pusula açık kalmalı. **Geçişte Codex’i kapatıp aç** seçeneği tek bir Codex masaüstü penceresine normal kapatma isteği gönderir. Otomatik kapatma için yakın zamanda kota nedeniyle duran bir işlem gerekir. Kapanmayan pencere, başka CLI oturumları veya belirsiz durumlar geçişi bekletebilir. Uygulama zorla kapatılmaz. Geçişten sonra Windows’tan Codex’i açması istenir.
+**Oto geçiş** varsayılan olarak kapalıdır. İki veya daha fazla yerel kişisel hesapla açtığında Pusula, yaklaşık 90 saniyede bir etkin hesabı kontrol eder. Kota gerçekten tükendiyse yeni ölçümle kullanım hakkı doğrulanan ilk kayıtlı hesabı seçer. Pusula açık kalmalı. **Geçişte Codex’i kapatıp aç** seçeneği, Windows Yeniden Başlatma Yöneticisi üzerinden doğrulanmış tek Codex masaüstü işleminden çıkmasını ister. Pusula, Codex ve CLI oturumları tamamen kapanmadan hesap değiştirmez. Otomatik kapatma için yakın zamanda kota nedeniyle duran bir işlem gerekir. Kapanmayan pencere, başka CLI oturumları veya belirsiz durumlar geçişi bekletebilir. Uygulama zorla kapatılmaz. Geçişten sonra Windows’tan Codex’i açması istenir.
+
+Pusula kotanın dolduğunu izlerken **Geç** düğmesini kendin kullansan da son bir saat içinde kota yüzünden duran tek bir sohbet doğrulanırsa otomatik algılama önce o sohbeti sürdürür. Hedef olarak yalnızca seçtiğin hesap kullanılır. Pusula kapalıyken duran eski işler kendiliğinden başlatılmaz.
 
 **Oto geçiş → Bekleyen mesajları sırayla gönder** seçeneği varsayılan olarak kapalıdır. Açarsan Pusula, elle veya otomatik yerel hesap geçişinden önce Codex Desktop kuyruğunu kontrol eder. Otomatik devam için doğrulanan bir sohbet varsa yalnızca o sohbete bakar ve önce yarım kalan işi sürdürür. Elle geçişte tek bir sohbetin kuyruğu varsa göndermeye başlar. Hesap eklemek gönderim başlatmaz.
 

@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Windows x64 installer · 0.5.3](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/Codex-Pusula-0.5.3-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.3) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.3/SHA256SUMS.txt)
+**[Windows x64 installer · 0.5.4](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.4) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -30,7 +30,9 @@ In **Overview → Account pool**, your active sign-in stays at the top. Compare 
 
 Use **Add account** to sign in to each personal account once in the browser. In local mode, adding an account leaves your current sign-in active. Quit Codex Desktop and its CLI, click **Switch** when enabled, wait for verification, then reopen Codex. Expired sessions may need a new sign-in.
 
-**Auto switch** is off by default. With at least two local personal accounts, Pusula checks the active one about every 90 seconds. When the allowance runs out, it selects the first saved account with freshly verified usage available. Keep Pusula running. **Close and reopen Codex when switching** asks a single Codex desktop window to quit normally. An automatic close requires a recent quota stop. An open window, other CLI sessions or an uncertain result can delay switching. Pusula never forces a quit. After switching it asks Windows to open Codex.
+**Auto switch** is off by default. With at least two local personal accounts, Pusula checks the active one about every 90 seconds. When the allowance runs out, it selects the first saved account with freshly verified usage available. Keep Pusula running. **Close and reopen Codex when switching** uses Windows Restart Manager to ask a single verified Codex desktop process to exit. Pusula waits for Codex and its CLI sessions to exit before switching accounts. An automatic close requires a recent quota stop. An open window, other CLI sessions or an uncertain result can delay switching. Pusula never forces a quit. After switching it asks Windows to open Codex.
+
+When automatic detection is monitoring usage, clicking **Switch** also resumes a single verified quota stop from the past hour on the account you selected. Pusula does not automatically retry old work that stopped while it was closed.
 
 **Auto switch → Send queued messages in order** defaults to off. When enabled, Pusula checks the Codex Desktop queue before a manual or automatic local account switch. If a chat is verified for automatic continuation, Pusula uses only that chat and resumes the unfinished task first. A manual switch starts sending only when one chat has queued messages. Adding an account never starts delivery.
 
