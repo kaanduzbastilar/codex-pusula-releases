@@ -4,7 +4,7 @@
 
 Windows’ta Codex kullanım haklarını ve yenilenme saatlerini izle. Kişisel hesapların arasında geçiş yap ve seçtiğin sohbetleri şifreli metin yedeğine aktar.
 
-**[Windows x64 kurucu · 0.5.4](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.4) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/SHA256SUMS.txt)
+**[Windows x64 kurucu · 0.5.5](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/Codex-Pusula-0.5.5-Windows-x64-Setup.exe)** · [Taşınabilir ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/Codex-Pusula-0.5.5-Windows-x64.zip) · [Sürüm notları](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.5) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/SHA256SUMS.txt)
 
 Windows uygulaması dijital imza taşımıyor. Yeni sürümlerden haberdar olmak için GitHub’da **Watch → Custom → Releases** seçeneğini işaretle.
 
@@ -25,6 +25,8 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 İnternet bağlantısı olmayan bir PC için [Microsoft’un tam x64 kurucusunu](https://go.microsoft.com/fwlink/?linkid=2124701) başka bir bilgisayarda indir, taşı ve çalıştır. Sonra uygulamayı yeniden aç.
 
 ## Hesap havuzu
+
+**0.5.5** · Otomatik algılama açıksa Pusula, kota yüzünden duran tek bir sohbeti doğruladığında yeni hesaptan o sohbete bir kez devam komutu gönderir. Bekleyen mesaj gerekmez. Sohbet hesaba özel kuyruk listesinde görünmese bile son işlem doğrudan kontrol edilir.
 
 **Genel bakış → Hesap havuzu** bölümünde aktif oturum üstte kalır. Kayıtlı kişisel hesapların limitlerini geçiş yapmadan karşılaştırabilirsin. **Yenile** her hesabı ayrı Codex profilinde kontrol eder. Havuzda kalan yüzdeler, yerel yenilenme saatleri ve son ölçüm görünür. Kontrol başarısız olursa **Önceki ölçüm** etiketi eski veriyi belirtir. **Kapat ve geç** sonrasında Codex tepside kalırsa 60 saniye içinde tepsiden çıkış yap ve ayrı CLI oturumlarını kapat. Beklerken geçişi iptal edebilirsin. Pusula kapandığında bu ölçümler silinir. Üç veya daha fazla alternatif hesap listelendiğinde arama alanı açılır.
 

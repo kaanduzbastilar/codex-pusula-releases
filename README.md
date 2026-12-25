@@ -4,7 +4,7 @@
 
 See how much Codex usage you have left and when it resets. Switch personal accounts and export the chats you choose to an encrypted backup.
 
-**[Windows x64 installer · 0.5.4](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/Codex-Pusula-0.5.4-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.4) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.4/SHA256SUMS.txt)
+**[Windows x64 installer · 0.5.5](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/Codex-Pusula-0.5.5-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/Codex-Pusula-0.5.5-Windows-x64.zip) · [Release notes](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/tag/v0.5.5) · [SHA-256](https://github.com/kaanduzbastilar/codex-pusula-releases/releases/download/v0.5.5/SHA256SUMS.txt)
 
 The Windows app is unsigned. To receive release notifications on GitHub, select **Watch → Custom → Releases**.
 
@@ -25,6 +25,8 @@ At launch the app skips setup if Microsoft Edge WebView2 Runtime is available. I
 For an offline PC, get the [Microsoft x64 standalone installer](https://go.microsoft.com/fwlink/?linkid=2124701) on another computer, transfer and run it, then reopen the app.
 
 ## Account pool
+
+**0.5.5** · With automatic detection enabled, Pusula sends one continuation after switching accounts when it verifies a single chat interrupted by a usage limit. This works even if no messages are queued and the chat is absent from the account-specific queue list.
 
 In **Overview → Account pool**, your active sign-in stays at the top. Compare saved personal accounts without switching. **Refresh** checks their limits in separate Codex profiles. The pool shows remaining usage, local reset times and the last check. **Previous reading** marks an older result if a check fails. If **Close and switch** leaves Codex running in the tray, quit it there and close any separate CLI sessions within 60 seconds. You can cancel while waiting. These readings are cleared when you quit Pusula. Search appears when at least three other entries are listed.
 
